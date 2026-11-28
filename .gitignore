@@ -1,0 +1,8 @@
+# Reports the script generates
+PC-CheckUp_*.txt
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
